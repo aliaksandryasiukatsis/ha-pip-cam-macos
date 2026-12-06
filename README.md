@@ -3,9 +3,9 @@
 [![CI](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/alexandryasukaitisss-cmd/ha-pip-cam-macos)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases)
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-[Русский](README.ru.md) · [Releases](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases) · [MIT](LICENSE)
+[Русский](README.ru.md) · [Releases](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases) · [Apache 2.0](LICENSE)
 
 **A native macOS menu bar floating Picture-in-Picture (PiP) live camera viewer for `go2rtc` / HLS streams — with optional Home Assistant motion alerts, last-clip playback, and live room climate in your menu bar.**
 
@@ -64,4 +64,4 @@ swift test
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](LICENSE).

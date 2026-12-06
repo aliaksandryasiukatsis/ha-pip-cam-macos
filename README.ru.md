@@ -3,9 +3,9 @@
 [![CI](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/alexandryasukaitisss-cmd/ha-pip-cam-macos)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases)
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-[English](README.md) · [Релизы](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases) · [MIT](LICENSE)
+[English](README.md) · [Релизы](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases) · [Apache 2.0](LICENSE)
 
 **Нативное macOS-приложение в menu bar для плавающего Picture-in-Picture (PiP) окна камеры (`go2rtc` / HLS) — с опциональными датчиками климата, уведомлениями о движении и просмотром последнего клипа из Home Assistant.**
 
@@ -55,4 +55,4 @@ swift test
 
 ## Лицензия
 
-MIT. См. [LICENSE](LICENSE).
+Apache License 2.0. См. [LICENSE](LICENSE).
