@@ -1,11 +1,11 @@
 # HA PiP Cam
 
-[![CI](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/alexandryasukaitisss-cmd/ha-pip-cam-macos)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases)
-[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos)
+[![CI](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/aliaksandryasiukatsis/ha-pip-cam-macos)](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos/releases)
+[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-[English](README.md) · [Релизы](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases) · [Apache 2.0](LICENSE)
+[English](README.md) · [Релизы](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos/releases) · [Apache 2.0](LICENSE)
 
 **Нативное macOS-приложение в menu bar для плавающего Picture-in-Picture (PiP) окна камеры (`go2rtc` / HLS) — с опциональными датчиками климата, уведомлениями о движении и просмотром последнего клипа из Home Assistant.**
 
@@ -26,12 +26,12 @@
 ### Homebrew (рекомендуется)
 
 ```sh
-brew install --cask alexandryasukaitisss-cmd/tap/ha-pip-cam
+brew install --cask aliaksandryasiukatsis/tap/ha-pip-cam
 ```
 
 ### Прямое скачивание
 
-Скачайте `HAPiPCam-0.2.5-macos-arm64.zip` из [GitHub Releases](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases), распакуйте и перенесите `HAPiPCam.app` в `/Applications`.
+Скачайте `HAPiPCam-0.2.5-macos-arm64.zip` из [GitHub Releases](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos/releases), распакуйте и перенесите `HAPiPCam.app` в `/Applications`.
 
 > [!NOTE]
 > **Первый запуск на macOS (без платной нотаризации Apple):** Готовые сборки подписаны ad-hoc, поэтому при первом запуске Gatekeeper покажет предупреждение *«Apple не удалось подтвердить, что файл «HAPiPCam» не содержит вредоносного ПО»*. Чтобы открыть один раз:
@@ -41,7 +41,7 @@ brew install --cask alexandryasukaitisss-cmd/tap/ha-pip-cam
 ### Сборка из исходников
 
 ```sh
-git clone https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos.git
+git clone https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos.git
 cd ha-pip-cam-macos
 chmod +x script/build_and_run.sh
 ./script/build_and_run.sh --run

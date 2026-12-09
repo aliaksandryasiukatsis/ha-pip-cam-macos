@@ -18,7 +18,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private let model = CameraViewModel()
     private let player = StreamPlayer()
     private let updater = GitHubCommitUpdater(
-        repository: "alexandryasukaitisss-cmd/ha-pip-cam-macos",
+        repository: "aliaksandryasiukatsis/ha-pip-cam-macos",
         bundleName: "HAPiPCam.app",
         executableName: "HAPiPCam"
     )

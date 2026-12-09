@@ -1,11 +1,11 @@
 # HA PiP Cam
 
-[![CI](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/alexandryasukaitisss-cmd/ha-pip-cam-macos)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases)
-[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos)
+[![CI](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/aliaksandryasiukatsis/ha-pip-cam-macos)](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos/releases)
+[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-[Русский](README.ru.md) · [Releases](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases) · [Apache 2.0](LICENSE)
+[Русский](README.ru.md) · [Releases](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos/releases) · [Apache 2.0](LICENSE)
 
 **A native macOS menu bar floating Picture-in-Picture (PiP) live camera viewer for `go2rtc` / HLS streams — with optional Home Assistant motion alerts, last-clip playback, and live room climate in your menu bar.**
 
@@ -26,12 +26,12 @@ Keep an eye on a front door, nursery, 3D printer, pet cam, or workshop stream wh
 ### Homebrew (recommended)
 
 ```sh
-brew install --cask alexandryasukaitisss-cmd/tap/ha-pip-cam
+brew install --cask aliaksandryasiukatsis/tap/ha-pip-cam
 ```
 
 ### Direct download
 
-Download `HAPiPCam-0.2.5-macos-arm64.zip` from [GitHub Releases](https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases), unzip, and move `HAPiPCam.app` into `/Applications`.
+Download `HAPiPCam-0.2.5-macos-arm64.zip` from [GitHub Releases](https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos/releases), unzip, and move `HAPiPCam.app` into `/Applications`.
 
 > [!NOTE]
 > **First launch on macOS (not Apple-notarized):** Prebuilt releases are ad-hoc signed, so macOS Gatekeeper will show *"Apple could not verify 'HAPiPCam' is free of malware"* on first launch. To open it once:
@@ -41,7 +41,7 @@ Download `HAPiPCam-0.2.5-macos-arm64.zip` from [GitHub Releases](https://github.
 ### Build from source (macOS 14+, Swift 6)
 
 ```sh
-git clone https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos.git
+git clone https://github.com/aliaksandryasiukatsis/ha-pip-cam-macos.git
 cd ha-pip-cam-macos
 chmod +x script/build_and_run.sh
 ./script/build_and_run.sh --run
